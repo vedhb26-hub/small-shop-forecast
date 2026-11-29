@@ -1,0 +1,9 @@
+history_days,seasonal_naive_wape,seasonal_naive_rmsse,moving_avg_28_wape,moving_avg_28_rmsse,global_lgbm_wape,global_lgbm_rmsse,pct_items_global_beats_naive,slice,n_items
+28,0.933,1.134,0.7998,0.8953,0.7676,0.957,73.0,all_items,400
+56,0.933,1.0865,0.7998,0.8535,0.7534,0.8975,75.0,all_items,400
+84,0.933,1.1458,0.7998,0.9173,0.7497,0.9712,71.5,all_items,400
+365,0.933,1.0508,0.7998,0.82,0.7587,0.8959,67.8,all_items,400
+28,1.0994,1.1511,0.9247,0.9012,0.8804,0.9675,72.1,low_volume_items (mean <= 3/day),351
+56,1.0994,1.1035,0.9247,0.8607,0.8669,0.9123,72.1,low_volume_items (mean <= 3/day),351
+84,1.0994,1.1649,0.9247,0.9283,0.8726,0.9995,71.2,low_volume_items (mean <= 3/day),351
+365,1.0994,1.0437,0.9247,0.8066,0.8656,0.8785,70.1,low_volume_items (mean <= 3/day),351
