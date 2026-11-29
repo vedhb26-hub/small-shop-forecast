@@ -68,7 +68,7 @@ class GlobalLGBM:
             objective=self.objective,
             learning_rate=0.06, num_leaves=63, min_data_in_leaf=50,
             feature_fraction=0.9, bagging_fraction=0.9, bagging_freq=1,
-            verbosity=-1, n_jobs=-1,
+            verbosity=-1, n_jobs=2,  # capped: tiny cloud containers thrash with -1
         )
         cols = [c for c in FEATURE_COLS if c in usable.columns]
         cat_cols = [c for c in ("item_id", "dow", "month") if c in cols]
